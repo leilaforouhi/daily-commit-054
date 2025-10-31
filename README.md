@@ -6,4 +6,4 @@ def factorial(n):
 
 if __name__ == "__main__":
     num = 5
-    print(f"Factorial of {num}: {factorial(nu)}")
+    print(f"Factorial of {num}: {factorial(num)}")
